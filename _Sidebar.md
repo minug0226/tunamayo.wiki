@@ -1,0 +1,15 @@
+- [Home](https://github.com/minug0226/tunamayo/wiki)
+- Team
+    - [Introduction](https://github.com/minug0226/tunamayo/wiki/Team-Introduction)
+    - [Dev rule](https://github.com/minug0226/tunamayo/wiki/Dev-rule)
+    - [Cultural rule](https://github.com/minug0226/tunamayo/wiki/Cultural-rule)
+- Plan
+    - [Requirements](https://github.com/minug0226/tunamayo/wiki/Requirements)
+    - [DB schema](https://github.com/minug0226/tunamayo/wiki/DB-schema)
+    - [API docs](https://mayo-tuna.gitbook.io/tunamayo/)
+    - [Wireframe](https://github.com/minug0226/tunamayo/wiki/Wirefram)
+    - [Design system](https://github.com/minug0226/tunamayo/wiki/Design-system)
+    - [UI Design](https://github.com/minug0226/tunamayo/wiki/UI-Design)
+- Tech
+    - [Stack](https://github.com/minug0226/tunamayo/wiki/Stack)
+- [Prototype](https://github.com/minug0226/tunamayo/wiki/Prototype)
